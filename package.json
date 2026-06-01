@@ -1,0 +1,27 @@
+{
+  "name": "ai-code-explainer-cli",
+  "version": "1.0.0",
+  "description": "A developer CLI tool that reads source code files or git diffs and prints structured AI-powered explanations, refactor suggestions, and complexity analyses.",
+  "main": "bin/index.js",
+  "bin": {
+    "q-explain": "./bin/index.js"
+  },
+  "scripts": {
+    "start": "node bin/index.js"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "gemini",
+    "developer-tools",
+    "code-reviewer"
+  ],
+  "author": "Keerthan-04",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.5",
+    "picocolors": "^1.0.0"
+  }
+}
